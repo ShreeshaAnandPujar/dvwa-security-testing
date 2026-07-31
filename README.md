@@ -10,7 +10,7 @@ This project documents a hands-on vulnerability assessment of the **Damn Vulnera
 - **Environment**: Kali Linux 2025  
 - **Prepared by**: Shreesha Anand Pujar  
 - **LinkedIn**: [Shreesha Anand Pujar](https://www.linkedin.com/in/shreesha-anand-pujar-ba1b96369/)  
-- **Date**: August 2025  
+- **Date**: July 2026  
 - **Task**: FutureInterns – Task 1  
 
 ---
